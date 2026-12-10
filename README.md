@@ -68,22 +68,6 @@
 ## $ns run
  
 # OUTPUT:
-
-
-
-
-
-## MARK ALLOCATION	TOTAL MARKS	MARKS OBTAINED
-## PERFORMANCE	20	
-## OBSERVATION	20	
-## RECORD	20	
-## OUTPUT	20	
-## VIVA	20	
-## TOTAL	100	
-
-
-
-
-
+<img width="1280" height="719" alt="image" src="https://github.com/user-attachments/assets/5e4f049d-9ba3-4787-802c-43a6118e0d93" />
 ## RESULT:
 ## Thus the Stop and Wait protocol is implemented using NS2 and the output is verified successfully.
